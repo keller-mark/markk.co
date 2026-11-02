@@ -6,6 +6,13 @@ import { Link } from 'waku';
 // Copied from https://github.com/keller-mark/markk.co/blob/87ecbd028c2409e80c6f1b243e9913a48d11bf12/src/Intro.jsx
 const news = [
   {
+    date: "November 2, 2026",
+    slug: "hubmap-portal-nat-comms",
+    description: (<p>
+      HuBMAP Data Portal paper published in <a href="https://doi.org/10.1038/s41467-026-77835-z">Nature Communications</a> and highlighted in an HMS <a href="https://hms.harvard.edu/news/most-comprehensive-atlas-healthy-human-tissue-launched-help-understand-disease">article</a>.
+    </p>),
+  },
+  {
     date: "October 1, 2026",
     slug: "necb-oct-2026",
     description: (<p>
