@@ -6,6 +6,20 @@ import { Link } from 'waku';
 // Copied from https://github.com/keller-mark/markk.co/blob/87ecbd028c2409e80c6f1b243e9913a48d11bf12/src/Intro.jsx
 const news = [
   {
+    date: "November 12, 2026",
+    slug: "ieee-vis-2026-cga-survey",
+    description: (<p>
+      Presented on our survey of single-cell atlas visualizations in the biological literature at <a href="https://ieeevis.org/year/2026/program/content/176aad79-43e8-44b3-82ef-f3ddd069b9d9/">IEEE VIS 2026</a> in Boston, MA.
+    </p>),
+  },
+  {
+    date: "November 10, 2026",
+    slug: "ieee-vis-2026-pluot-poster",
+    description: (<p>
+      Presented a poster about Pluot at <a href="https://ieeevis.org/year/2026/program/content/c7042551-436d-44f1-827d-c2b6ed2cef8a/">IEEE VIS 2026</a> in Boston, MA.
+    </p>),
+  },
+  {
     date: "November 2, 2026",
     slug: "hubmap-portal-nat-comms",
     description: (<p>
