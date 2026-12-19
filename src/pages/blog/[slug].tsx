@@ -2,7 +2,7 @@ import { Link } from 'waku';
 import type { PageProps } from 'waku/router';
 import { getBlogPostPaths, getBlogPost, getBlogPosts } from '../../lib';
 
-export default async function BlogArticlePage({ slug }: PageProps<'/blog/[slug]'>) {
+export default async function BlogArticlePage({ params: { slug } }: PageProps<'/blog/[slug]'>) {
   const posts = (await getBlogPosts()).toReversed();
   const { title, html } = await getBlogPost(slug);
 

@@ -3,7 +3,7 @@ import type { PageProps } from 'waku/router';
 
 // TODO: see https://github.com/wakujs/waku/blob/main/examples/03_demo/src/pages/%5Bslug%5D.tsx
 
-export default async function PhotoPage({ album, photo }: PageProps<'/photos/[album]/[photo]'>) {
+export default async function PhotoPage({ params: { album, photo } }: PageProps<'/photos/[album]/[photo]'>) {
   const data = await getData(album, photo);
 
   return (
