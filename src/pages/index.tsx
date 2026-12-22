@@ -27,10 +27,9 @@ export default async function HomePage() {
           <br/>
           My long-term goal is to develop tools that enable interpretation and communication of complex and interconnected biological datasets, informed by close collaboration with target users and existing literature.
         </p>
-        <ResearchNews/>
       </div>
       <div className="padded-content">
-        <Research />
+        <ResearchNews/>
       </div>
     </div>
   );
